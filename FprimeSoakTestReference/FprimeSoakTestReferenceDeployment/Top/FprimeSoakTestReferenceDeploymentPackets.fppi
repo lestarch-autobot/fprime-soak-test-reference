@@ -24,6 +24,8 @@ telemetry packets FprimeSoakTestReferenceDeploymentPackets {
     CdhCore.events.EventsDropped
     ComCcsds.commsBufferManager.NoBuffs
     ComCcsds.commsBufferManager.EmptyBuffs
+    ComCcsds.apidSequenceValidator.MismatchCount
+    ComCcsds.apidSequenceValidator.ReportingEnabled
     Rfm69.rfm69Manager.RxCrcErrors
     FprimeSoakTestReference.rateGroup1KHz.RgCycleSlips
     FprimeSoakTestReference.rateGroup10Hz.RgCycleSlips
